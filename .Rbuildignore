@@ -4,3 +4,5 @@
 ^\.github$
 ^README\.Rmd$
 ^data-raw$
+^AGENTS\.md$
+^CLAUDE\.md$
